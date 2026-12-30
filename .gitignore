@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# Échantillons malveillants de test : jamais versionnés (scripts actifs)
+Virus.batch
+virus.sh
+*.bat
+*.cmd
